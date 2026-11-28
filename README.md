@@ -4,7 +4,7 @@
 
 Computer Science student and Backend & Full-Stack Developer, **open to internship opportunities**. I build APIs, authentication systems, and payment and advertising platforms with Node.js, MongoDB, PHP, and MySQL, and I'm keen to grow on a real engineering team.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-emmanuelnoah.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://emmanuelnoah.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-emmanuelnoah.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://emmanuelnoah)
 [![Email](https://img.shields.io/badge/Email-rexxwurld@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rexxwurld@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Rexxwurld-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rexxwurld)
 
