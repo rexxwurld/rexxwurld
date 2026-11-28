@@ -4,7 +4,7 @@
 
 Computer Science student and Backend & Full-Stack Developer, **open to internship opportunities**. I build APIs, authentication systems, and payment and advertising platforms with Node.js, MongoDB, PHP, and MySQL, and I'm keen to grow on a real engineering team.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-emmanuelnoah-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://emmanuelnoah)
+[![Portfolio](https://img.shields.io/badge/Portfolio-emmanuelnoah.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://emmanuelnoah.com)
 [![Email](https://img.shields.io/badge/Email-rexxwurld@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rexxwurld@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Rexxwurld-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rexxwurld)
 
@@ -34,7 +34,7 @@ I've built projects with **Node.js, Express.js, PHP, JavaScript, MongoDB, MySQL,
 
 ### Tools
 
-[![](https://skillicons.dev/icons?i=docker)](https://skillicons.dev)
+[![](https://skillicons.dev/icons?i=git,github,docker)](https://skillicons.dev)
 
 ---
 
@@ -70,15 +70,16 @@ Business / Merchant
 A self-hosted advertising platform connecting advertisers and publishers. It handles campaign management, ad serving, auctions, billing, fraud protection, publisher payouts, and ledger-backed accounting.
 
 **Stack:** PHP • MySQL • JavaScript • HTML • CSS
-**Link:** [Live app](https://eliteadx.42web.io)
+**Links:** [Live app](https://eliteadx.42web.io) • [Code](https://github.com/rexxwurld/EliteAdx-)
 
 ---
 
-### 📓 Capty: Trade Journal
+### 🔒 Capty: Trade Journal *(private project)*
 
 A trade journal available as a mobile app and an installable web app. Traders log trades with chart screenshots, track outcomes and stats, keep a diary, and plan their trading days. It runs on a PHP/MySQL REST API with token-based sessions, email verification, and rate limiting.
 
 **Stack:** React Native (Expo) • PHP • MySQL • REST API • JavaScript
+**Link:** [Live app](https://antiquewhite-duck-684963.hostingersite.com/web/)
 
 ---
 
@@ -124,7 +125,6 @@ I build mobile apps that connect to real backend APIs: **.NET MAUI** (UBEE, UNIV
 ## 📚 Currently Learning
 
 - **C#**
-- **Git & GitHub**
 - **React Native (Expo)**
 
 Next on my list: Linux, Redis, Nginx, deployment, and system design.
